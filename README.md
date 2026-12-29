@@ -4,13 +4,13 @@ API wrapper for the trace.moe API written in TypeScript.
 
 ## Installing
 
-Using yarn:
+Using `yarn`:
 
 ```bash
 $ yarn add trace-moe-api
 ```
 
-Using npm:
+Using `npm`:
 
 ```bash
 $ npm i trace-moe-api
